@@ -1,4 +1,4 @@
-# Hogwarts Planner
+# Hogwarts Work Planner
 
 A local, Hogwarts-inspired planner for seminars, projects, exam revision, study sessions and personal plans.
 
